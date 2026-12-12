@@ -1,4 +1,7 @@
 ---
+import { Image } from "astro:assets"
+import profileImage from "../assets/dominic.webp"
+
 const personalImageAlt = "Dominic Santiago Ramos"
 import Badge from "@/components/Badge.astro"
 import GitHubIcon from "@/components/icons/GitHub.astro"
@@ -9,11 +12,14 @@ import SocialPill from "@/components/SocialPill.astro"
 
 <div class="max-w-2xl">
   <div class="flex items-center gap-4 mb-6">
-    <img
-      width="96"
-      height="96"
+    <Image
+      src={profileImage}
+      width={96}
+      height={96}
+      format="webp"
+      quality={80}
+      loading="eager"
       class="rounded-full shadow-lg size-16 md:size-20 object-cover"
-      src="/dominic.jpg"
       alt={personalImageAlt}
     />
     <Badge>Disponible para trabajar</Badge>

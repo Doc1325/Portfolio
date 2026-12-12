@@ -1,4 +1,7 @@
 ---
+import { Image } from "astro:assets";
+import profileImage from "../assets/me.jpg";
+
 const personalImageAlt = "Dominic Santiago Ramos";
 
 const SKILLS = [
@@ -50,12 +53,15 @@ Mi principal punto fuerte es la capacidad de ver cada pieza de software desde el
     </ul>
   </div>
 
-  <img
-    width="200"
-    height="200"
-    src="/me.jpg"
+  <Image
+    src={profileImage}
+    width={256}
+    height={256}
+    format="webp"
+    quality={80}
+    loading="eager"
     alt={personalImageAlt}
-    class="order-1 object-cover w-64 h-full p-1 md:order-2 rotate-3 lg:p-2 lg:w-64 aspect-square rounded-2xl bg-black/20 dark:bg-yellow-500/5 ring-1 ring-black/70 dark:ring-white/20"
+    class="order-1 object-cover w-64 h-auto p-1 md:order-2 rotate-3 lg:p-2 lg:w-64 aspect-square rounded-2xl bg-black/20 dark:bg-yellow-500/5 ring-1 ring-black/70 dark:ring-white/20"
     style="object-position: 50% 50%"
   />
 </article>
